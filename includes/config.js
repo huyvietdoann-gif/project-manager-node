@@ -2,7 +2,7 @@
 const { MongoClient, ObjectId } = require('mongodb');
 
 const CONFIG = {
-    MONGO_URI: 'mongodb+srv://hvd:password@cluster0.bgjsvpm.mongodb.net/?appName=Cluster0',
+    MONGO_URI: process.env.MONGO_URI || 'mongodb://localhost:27017',
     DB_NAME:   'product_manager',
     PORT:      3000,
     SITE_URL:  'http://localhost:3000',

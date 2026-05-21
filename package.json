@@ -12,6 +12,7 @@
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cookie-session": "^2.1.1",
+    "dotenv": "^17.4.2",
     "mongodb": "^7.2.0",
     "multiparty": "^4.3.0"
   }

@@ -1,9 +1,10 @@
-// server.js - Node.js HTTP server thuần (không dùng Express)
+require('dotenv').config();
 const http    = require('http');
 const fs      = require('fs');
 const path    = require('path');
 const bcrypt  = require('bcryptjs');
 const multiparty = require('multiparty');
+
 
 const {
     CONFIG, getDB, ObjectId,
